@@ -1,0 +1,18 @@
+version: 2
+updates:
+  # Gradle dependencies, plugins and wrapper. Versions live in gradle.properties.
+  - package-ecosystem: "gradle"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    groups:
+      # The Quarkus BOM and Gradle plugin share quarkusPlatformVersion.
+      quarkus:
+        patterns:
+          - "io.quarkus*"
+
+  # Base image in src/main/docker/Dockerfile.jvm
+  - package-ecosystem: "docker"
+    directory: "/src/main/docker"
+    schedule:
+      interval: "weekly"
