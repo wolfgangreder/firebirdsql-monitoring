@@ -57,6 +57,7 @@ Statistics metrics (`headerpage_*`, `data_*`, `index_*`) collected separately on
 | `FIREBIRD_STATISTICS_SO_TIMEOUT` | `10m` | Statistics service socket timeout |
 | `FIREBIRD_STATISTICS_CONNECT_TIMEOUT` | `5s` | Statistics service connect timeout |
 | `FIREBIRD_WORKER_THREADS` | `20` | Max blocking worker threads |
+| `QUARKUS_LOG_CONSOLE_JSON_ENABLED` | `true` | JSON console logging; `false` for plain text |
 
 ## REST API
 
